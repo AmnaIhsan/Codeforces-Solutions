@@ -6,7 +6,7 @@
 
 [![Language](https://img.shields.io/badge/language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus)](https://isocpp.org/)
 [![Platform](https://img.shields.io/badge/platform-Codeforces-1f8acb?style=for-the-badge)](https://codeforces.com/)
-[![Solutions](https://img.shields.io/badge/solutions-28-2ea44f?style=for-the-badge)](#-statistics)
+[![Solutions](https://img.shields.io/badge/solutions-29-2ea44f?style=for-the-badge)](#-statistics)
 [![Sync](https://img.shields.io/badge/sync-Codeforces%20extension-8957e5?style=for-the-badge)](#-synchronization)
 
 [**Browse solutions**](#-solution-index) · [**Statistics**](#-statistics) · [**Topics**](#-topics) · [**Codeforces profile**](https://codeforces.com/profile/AmnaIhsan)
@@ -22,8 +22,8 @@
 
 | <sub>ACCEPTED SOLUTIONS</sub> | <sub>PRIMARY LANGUAGE</sub> | <sub>PROBLEM METADATA</sub> |
 |:---:|:---:|:---:|
-| <h2>28</h2> | <h2>C++</h2> | <h2>28/28</h2> |
-| ![Solutions](https://img.shields.io/badge/solutions-28-2ea44f?style=for-the-badge) | ![Language](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge) | ![Metadata](https://img.shields.io/badge/metadata-matched-8957e5?style=for-the-badge) |
+| <h2>29</h2> | <h2>C++</h2> | <h2>29/29</h2> |
+| ![Solutions](https://img.shields.io/badge/solutions-29-2ea44f?style=for-the-badge) | ![Language](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge) | ![Metadata](https://img.shields.io/badge/metadata-matched-8957e5?style=for-the-badge) |
 
 </div>
 
@@ -31,7 +31,7 @@
 
 | Codeforces rating | Solutions |
 |:--|--:|
-| 800 | 27 |
+| 800 | 28 |
 | 900–1199 | 1 |
 | 1200–1399 | 0 |
 | 1400+ | 0 |
@@ -40,8 +40,8 @@
 
 | Topic | Problems |
 |:--|--:|
-| Implementation | 21 |
-| Strings | 9 |
+| Implementation | 22 |
+| Strings | 10 |
 | Math | 6 |
 | Brute Force | 4 |
 | Greedy | 4 |
@@ -81,12 +81,13 @@
 | 20 | [Pangram](https://codeforces.com/problemset/problem/520/A) | 520 | 800 | Implementation, Strings | [C++](520A_Pangram.cpp) |
 | 21 | [Hulk](https://codeforces.com/problemset/problem/705/A) | 705 | 800 | Implementation | [C++](705A_Hulk.cpp) |
 | 22 | [Anton and Danik](https://codeforces.com/problemset/problem/734/A) | 734 | 800 | Implementation, Strings | [C++](734A_Anton_and_Danik.cpp) |
-| 23 | [Bear and Big Brother](https://codeforces.com/problemset/problem/791/A) | 791 | 800 | Implementation | [C++](791A_Bear_and_Big_Brother.cpp) |
-| 24 | [Hit the Lottery](https://codeforces.com/problemset/problem/996/A) | 996 | 800 | Dynamic Programming, Greedy | [C++](996A_Hit_the_Lottery.cpp) |
-| 25 | [In Search of an Easy Problem](https://codeforces.com/problemset/problem/1030/A) | 1030 | 800 | Implementation | [C++](1030A_In_Search_of_an_Easy_Problem.cpp) |
-| 26 | [Divisibility Problem](https://codeforces.com/problemset/problem/1328/A) | 1328 | 800 | Math | [C++](1328A_Divisibility_Problem.cpp) |
-| 27 | [Subtract Operation](https://codeforces.com/problemset/problem/1656/B) | 1656 | 1100 | Data Structures, Greedy, Math, Two Pointers | [C++](1656B_Subtract_Operation.cpp) |
-| 28 | [Sum](https://codeforces.com/problemset/problem/1742/A) | 1742 | 800 | Implementation | [C++](1742A_Sum.cpp) |
+| 23 | [Anton and Polyhedrons](https://codeforces.com/problemset/problem/785/A) | 785 | 800 | Implementation, Strings | [C++](785A_Anton_and_Polyhedrons.cpp) |
+| 24 | [Bear and Big Brother](https://codeforces.com/problemset/problem/791/A) | 791 | 800 | Implementation | [C++](791A_Bear_and_Big_Brother.cpp) |
+| 25 | [Hit the Lottery](https://codeforces.com/problemset/problem/996/A) | 996 | 800 | Dynamic Programming, Greedy | [C++](996A_Hit_the_Lottery.cpp) |
+| 26 | [In Search of an Easy Problem](https://codeforces.com/problemset/problem/1030/A) | 1030 | 800 | Implementation | [C++](1030A_In_Search_of_an_Easy_Problem.cpp) |
+| 27 | [Divisibility Problem](https://codeforces.com/problemset/problem/1328/A) | 1328 | 800 | Math | [C++](1328A_Divisibility_Problem.cpp) |
+| 28 | [Subtract Operation](https://codeforces.com/problemset/problem/1656/B) | 1656 | 1100 | Data Structures, Greedy, Math, Two Pointers | [C++](1656B_Subtract_Operation.cpp) |
+| 29 | [Sum](https://codeforces.com/problemset/problem/1742/A) | 1742 | 800 | Implementation | [C++](1742A_Sum.cpp) |
 <!-- SOLUTIONS:END -->
 
 ## 📚 Topics
@@ -135,10 +136,11 @@
 </details>
 
 <details>
-<summary><b>Implementation</b> (21)</summary>
+<summary><b>Implementation</b> (22)</summary>
 
 - [Anton and Danik](734A_Anton_and_Danik.cpp)
 - [Anton and Letters](443A_Anton_and_Letters.cpp)
+- [Anton and Polyhedrons](785A_Anton_and_Polyhedrons.cpp)
 - [Bear and Big Brother](791A_Bear_and_Big_Brother.cpp)
 - [Bit++](282A_Bit.cpp)
 - [Boy or Girl](236A_Boy_or_Girl.cpp)
@@ -181,9 +183,10 @@
 </details>
 
 <details>
-<summary><b>Strings</b> (9)</summary>
+<summary><b>Strings</b> (10)</summary>
 
 - [Anton and Danik](734A_Anton_and_Danik.cpp)
+- [Anton and Polyhedrons](785A_Anton_and_Polyhedrons.cpp)
 - [Boy or Girl](236A_Boy_or_Girl.cpp)
 - [Helpful Maths](339A_Helpful_Maths.cpp)
 - [Pangram](520A_Pangram.cpp)
