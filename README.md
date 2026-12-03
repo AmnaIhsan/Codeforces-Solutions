@@ -6,7 +6,7 @@
 
 [![Language](https://img.shields.io/badge/language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus)](https://isocpp.org/)
 [![Platform](https://img.shields.io/badge/platform-Codeforces-1f8acb?style=for-the-badge)](https://codeforces.com/)
-[![Solutions](https://img.shields.io/badge/solutions-31-2ea44f?style=for-the-badge)](#-statistics)
+[![Solutions](https://img.shields.io/badge/solutions-32-2ea44f?style=for-the-badge)](#-statistics)
 [![Sync](https://img.shields.io/badge/sync-Codeforces%20extension-8957e5?style=for-the-badge)](#-synchronization)
 
 [**Browse solutions**](#-solution-index) · [**Statistics**](#-statistics) · [**Topics**](#-topics) · [**Codeforces profile**](https://codeforces.com/profile/AmnaIhsan)
@@ -22,8 +22,8 @@
 
 | <sub>ACCEPTED SOLUTIONS</sub> | <sub>PRIMARY LANGUAGE</sub> | <sub>PROBLEM METADATA</sub> |
 |:---:|:---:|:---:|
-| <h2>31</h2> | <h2>C++</h2> | <h2>31/31</h2> |
-| ![Solutions](https://img.shields.io/badge/solutions-31-2ea44f?style=for-the-badge) | ![Language](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge) | ![Metadata](https://img.shields.io/badge/metadata-matched-8957e5?style=for-the-badge) |
+| <h2>32</h2> | <h2>C++</h2> | <h2>32/32</h2> |
+| ![Solutions](https://img.shields.io/badge/solutions-32-2ea44f?style=for-the-badge) | ![Language](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge) | ![Metadata](https://img.shields.io/badge/metadata-matched-8957e5?style=for-the-badge) |
 
 </div>
 
@@ -31,7 +31,7 @@
 
 | Codeforces rating | Solutions |
 |:--|--:|
-| 800 | 30 |
+| 800 | 31 |
 | 900–1199 | 1 |
 | 1200–1399 | 0 |
 | 1400+ | 0 |
@@ -43,7 +43,7 @@
 | Implementation | 22 |
 | Strings | 10 |
 | Math | 8 |
-| Brute Force | 4 |
+| Brute Force | 5 |
 | Greedy | 4 |
 | Constructive Algorithms | 2 |
 | Data Structures | 1 |
@@ -73,35 +73,37 @@
 | 10 | [Is your horseshoe on the other hoof?](https://codeforces.com/problemset/problem/228/A) | 228 | 800 | Implementation | [C++](228A_Is_your_horseshoe_on_the_other_hoof.cpp) |
 | 11 | [Team](https://codeforces.com/problemset/problem/231/A) | 231 | 800 | Brute Force, Greedy | [C++](231A_Team.cpp) |
 | 12 | [Boy or Girl](https://codeforces.com/problemset/problem/236/A) | 236 | 800 | Brute Force, Implementation, Strings | [C++](236A_Boy_or_Girl.cpp) |
-| 13 | [Beautiful Year](https://codeforces.com/problemset/problem/271/A) | 271 | 800 | Brute Force | [C++](271A_Beautiful_Year.cpp) |
-| 14 | [Word Capitalization](https://codeforces.com/problemset/problem/281/A) | 281 | 800 | Implementation, Strings | [C++](281A_Word_Capitalization.cpp) |
-| 15 | [Bit++](https://codeforces.com/problemset/problem/282/A) | 282 | 800 | Implementation | [C++](282A_Bit.cpp) |
-| 16 | [Helpful Maths](https://codeforces.com/problemset/problem/339/A) | 339 | 800 | Greedy, Implementation, Sorting, Strings | [C++](339A_Helpful_Maths.cpp) |
-| 17 | [Anton and Letters](https://codeforces.com/problemset/problem/443/A) | 443 | 800 | Constructive Algorithms, Implementation | [C++](443A_Anton_and_Letters.cpp) |
-| 18 | [George and Accommodation](https://codeforces.com/problemset/problem/467/A) | 467 | 800 | Implementation | [C++](467A_George_and_Accommodation.cpp) |
-| 19 | [Calculating Function](https://codeforces.com/problemset/problem/486/A) | 486 | 800 | Implementation, Math | [C++](486A_Calculating_Function.cpp) |
-| 20 | [Pangram](https://codeforces.com/problemset/problem/520/A) | 520 | 800 | Implementation, Strings | [C++](520A_Pangram.cpp) |
-| 21 | [Hulk](https://codeforces.com/problemset/problem/705/A) | 705 | 800 | Implementation | [C++](705A_Hulk.cpp) |
-| 22 | [Anton and Danik](https://codeforces.com/problemset/problem/734/A) | 734 | 800 | Implementation, Strings | [C++](734A_Anton_and_Danik.cpp) |
-| 23 | [Anton and Polyhedrons](https://codeforces.com/problemset/problem/785/A) | 785 | 800 | Implementation, Strings | [C++](785A_Anton_and_Polyhedrons.cpp) |
-| 24 | [Bear and Big Brother](https://codeforces.com/problemset/problem/791/A) | 791 | 800 | Implementation | [C++](791A_Bear_and_Big_Brother.cpp) |
-| 25 | [Hit the Lottery](https://codeforces.com/problemset/problem/996/A) | 996 | 800 | Dynamic Programming, Greedy | [C++](996A_Hit_the_Lottery.cpp) |
-| 26 | [In Search of an Easy Problem](https://codeforces.com/problemset/problem/1030/A) | 1030 | 800 | Implementation | [C++](1030A_In_Search_of_an_Easy_Problem.cpp) |
-| 27 | [Divisibility Problem](https://codeforces.com/problemset/problem/1328/A) | 1328 | 800 | Math | [C++](1328A_Divisibility_Problem.cpp) |
-| 28 | [Candies and Two Sisters](https://codeforces.com/problemset/problem/1335/A) | 1335 | 800 | Math | [C++](1335A_Candies_and_Two_Sisters.cpp) |
-| 29 | [Subtract Operation](https://codeforces.com/problemset/problem/1656/B) | 1656 | 1100 | Data Structures, Greedy, Math, Two Pointers | [C++](1656B_Subtract_Operation.cpp) |
-| 30 | [Sum](https://codeforces.com/problemset/problem/1742/A) | 1742 | 800 | Implementation | [C++](1742A_Sum.cpp) |
-| 31 | [Game with Integers](https://codeforces.com/problemset/problem/1899/A) | 1899 | 800 | Games, Math, Number Theory | [C++](1899A_Game_with_Integers.cpp) |
+| 13 | [Games](https://codeforces.com/problemset/problem/268/A) | 268 | 800 | Brute Force | [C++](268A_Games.cpp) |
+| 14 | [Beautiful Year](https://codeforces.com/problemset/problem/271/A) | 271 | 800 | Brute Force | [C++](271A_Beautiful_Year.cpp) |
+| 15 | [Word Capitalization](https://codeforces.com/problemset/problem/281/A) | 281 | 800 | Implementation, Strings | [C++](281A_Word_Capitalization.cpp) |
+| 16 | [Bit++](https://codeforces.com/problemset/problem/282/A) | 282 | 800 | Implementation | [C++](282A_Bit.cpp) |
+| 17 | [Helpful Maths](https://codeforces.com/problemset/problem/339/A) | 339 | 800 | Greedy, Implementation, Sorting, Strings | [C++](339A_Helpful_Maths.cpp) |
+| 18 | [Anton and Letters](https://codeforces.com/problemset/problem/443/A) | 443 | 800 | Constructive Algorithms, Implementation | [C++](443A_Anton_and_Letters.cpp) |
+| 19 | [George and Accommodation](https://codeforces.com/problemset/problem/467/A) | 467 | 800 | Implementation | [C++](467A_George_and_Accommodation.cpp) |
+| 20 | [Calculating Function](https://codeforces.com/problemset/problem/486/A) | 486 | 800 | Implementation, Math | [C++](486A_Calculating_Function.cpp) |
+| 21 | [Pangram](https://codeforces.com/problemset/problem/520/A) | 520 | 800 | Implementation, Strings | [C++](520A_Pangram.cpp) |
+| 22 | [Hulk](https://codeforces.com/problemset/problem/705/A) | 705 | 800 | Implementation | [C++](705A_Hulk.cpp) |
+| 23 | [Anton and Danik](https://codeforces.com/problemset/problem/734/A) | 734 | 800 | Implementation, Strings | [C++](734A_Anton_and_Danik.cpp) |
+| 24 | [Anton and Polyhedrons](https://codeforces.com/problemset/problem/785/A) | 785 | 800 | Implementation, Strings | [C++](785A_Anton_and_Polyhedrons.cpp) |
+| 25 | [Bear and Big Brother](https://codeforces.com/problemset/problem/791/A) | 791 | 800 | Implementation | [C++](791A_Bear_and_Big_Brother.cpp) |
+| 26 | [Hit the Lottery](https://codeforces.com/problemset/problem/996/A) | 996 | 800 | Dynamic Programming, Greedy | [C++](996A_Hit_the_Lottery.cpp) |
+| 27 | [In Search of an Easy Problem](https://codeforces.com/problemset/problem/1030/A) | 1030 | 800 | Implementation | [C++](1030A_In_Search_of_an_Easy_Problem.cpp) |
+| 28 | [Divisibility Problem](https://codeforces.com/problemset/problem/1328/A) | 1328 | 800 | Math | [C++](1328A_Divisibility_Problem.cpp) |
+| 29 | [Candies and Two Sisters](https://codeforces.com/problemset/problem/1335/A) | 1335 | 800 | Math | [C++](1335A_Candies_and_Two_Sisters.cpp) |
+| 30 | [Subtract Operation](https://codeforces.com/problemset/problem/1656/B) | 1656 | 1100 | Data Structures, Greedy, Math, Two Pointers | [C++](1656B_Subtract_Operation.cpp) |
+| 31 | [Sum](https://codeforces.com/problemset/problem/1742/A) | 1742 | 800 | Implementation | [C++](1742A_Sum.cpp) |
+| 32 | [Game with Integers](https://codeforces.com/problemset/problem/1899/A) | 1899 | 800 | Games, Math, Number Theory | [C++](1899A_Game_with_Integers.cpp) |
 <!-- SOLUTIONS:END -->
 
 ## 📚 Topics
 
 <!-- TOPICS:START -->
 <details>
-<summary><b>Brute Force</b> (4)</summary>
+<summary><b>Brute Force</b> (5)</summary>
 
 - [Beautiful Year](271A_Beautiful_Year.cpp)
 - [Boy or Girl](236A_Boy_or_Girl.cpp)
+- [Games](268A_Games.cpp)
 - [Team](231A_Team.cpp)
 - [Watermelon](4A_Watermelon.cpp)
 
