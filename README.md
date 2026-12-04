@@ -6,7 +6,7 @@
 
 [![Language](https://img.shields.io/badge/language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus)](https://isocpp.org/)
 [![Platform](https://img.shields.io/badge/platform-Codeforces-1f8acb?style=for-the-badge)](https://codeforces.com/)
-[![Solutions](https://img.shields.io/badge/solutions-32-2ea44f?style=for-the-badge)](#-statistics)
+[![Solutions](https://img.shields.io/badge/solutions-33-2ea44f?style=for-the-badge)](#-statistics)
 [![Sync](https://img.shields.io/badge/sync-Codeforces%20extension-8957e5?style=for-the-badge)](#-synchronization)
 
 [**Browse solutions**](#-solution-index) · [**Statistics**](#-statistics) · [**Topics**](#-topics) · [**Codeforces profile**](https://codeforces.com/profile/AmnaIhsan)
@@ -22,8 +22,8 @@
 
 | <sub>ACCEPTED SOLUTIONS</sub> | <sub>PRIMARY LANGUAGE</sub> | <sub>PROBLEM METADATA</sub> |
 |:---:|:---:|:---:|
-| <h2>32</h2> | <h2>C++</h2> | <h2>32/32</h2> |
-| ![Solutions](https://img.shields.io/badge/solutions-32-2ea44f?style=for-the-badge) | ![Language](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge) | ![Metadata](https://img.shields.io/badge/metadata-matched-8957e5?style=for-the-badge) |
+| <h2>33</h2> | <h2>C++</h2> | <h2>33/33</h2> |
+| ![Solutions](https://img.shields.io/badge/solutions-33-2ea44f?style=for-the-badge) | ![Language](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge) | ![Metadata](https://img.shields.io/badge/metadata-matched-8957e5?style=for-the-badge) |
 
 </div>
 
@@ -31,7 +31,7 @@
 
 | Codeforces rating | Solutions |
 |:--|--:|
-| 800 | 31 |
+| 800 | 32 |
 | 900–1199 | 1 |
 | 1200–1399 | 0 |
 | 1400+ | 0 |
@@ -40,10 +40,10 @@
 
 | Topic | Problems |
 |:--|--:|
-| Implementation | 22 |
-| Strings | 10 |
+| Implementation | 23 |
+| Strings | 11 |
 | Math | 8 |
-| Brute Force | 5 |
+| Brute Force | 6 |
 | Greedy | 4 |
 | Constructive Algorithms | 2 |
 | Data Structures | 1 |
@@ -91,21 +91,23 @@
 | 28 | [Divisibility Problem](https://codeforces.com/problemset/problem/1328/A) | 1328 | 800 | Math | [C++](1328A_Divisibility_Problem.cpp) |
 | 29 | [Candies and Two Sisters](https://codeforces.com/problemset/problem/1335/A) | 1335 | 800 | Math | [C++](1335A_Candies_and_Two_Sisters.cpp) |
 | 30 | [Subtract Operation](https://codeforces.com/problemset/problem/1656/B) | 1656 | 1100 | Data Structures, Greedy, Math, Two Pointers | [C++](1656B_Subtract_Operation.cpp) |
-| 31 | [Sum](https://codeforces.com/problemset/problem/1742/A) | 1742 | 800 | Implementation | [C++](1742A_Sum.cpp) |
-| 32 | [Game with Integers](https://codeforces.com/problemset/problem/1899/A) | 1899 | 800 | Games, Math, Number Theory | [C++](1899A_Game_with_Integers.cpp) |
+| 31 | [YES or YES?](https://codeforces.com/problemset/problem/1703/A) | 1703 | 800 | Brute Force, Implementation, Strings | [C++](1703A_YES_or_YES.cpp) |
+| 32 | [Sum](https://codeforces.com/problemset/problem/1742/A) | 1742 | 800 | Implementation | [C++](1742A_Sum.cpp) |
+| 33 | [Game with Integers](https://codeforces.com/problemset/problem/1899/A) | 1899 | 800 | Games, Math, Number Theory | [C++](1899A_Game_with_Integers.cpp) |
 <!-- SOLUTIONS:END -->
 
 ## 📚 Topics
 
 <!-- TOPICS:START -->
 <details>
-<summary><b>Brute Force</b> (5)</summary>
+<summary><b>Brute Force</b> (6)</summary>
 
 - [Beautiful Year](271A_Beautiful_Year.cpp)
 - [Boy or Girl](236A_Boy_or_Girl.cpp)
 - [Games](268A_Games.cpp)
 - [Team](231A_Team.cpp)
 - [Watermelon](4A_Watermelon.cpp)
+- [YES or YES?](1703A_YES_or_YES.cpp)
 
 </details>
 
@@ -149,7 +151,7 @@
 </details>
 
 <details>
-<summary><b>Implementation</b> (22)</summary>
+<summary><b>Implementation</b> (23)</summary>
 
 - [Anton and Danik](734A_Anton_and_Danik.cpp)
 - [Anton and Letters](443A_Anton_and_Letters.cpp)
@@ -173,6 +175,7 @@
 - [Ultra-Fast Mathematician](61A_UltraFast_Mathematician.cpp)
 - [Word](59A_Word.cpp)
 - [Word Capitalization](281A_Word_Capitalization.cpp)
+- [YES or YES?](1703A_YES_or_YES.cpp)
 
 </details>
 
@@ -205,7 +208,7 @@
 </details>
 
 <details>
-<summary><b>Strings</b> (10)</summary>
+<summary><b>Strings</b> (11)</summary>
 
 - [Anton and Danik](734A_Anton_and_Danik.cpp)
 - [Anton and Polyhedrons](785A_Anton_and_Polyhedrons.cpp)
@@ -217,6 +220,7 @@
 - [Way Too Long Words](71A_Way_Too_Long_Words.cpp)
 - [Word](59A_Word.cpp)
 - [Word Capitalization](281A_Word_Capitalization.cpp)
+- [YES or YES?](1703A_YES_or_YES.cpp)
 
 </details>
 
