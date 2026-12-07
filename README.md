@@ -6,7 +6,7 @@
 
 [![Language](https://img.shields.io/badge/language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus)](https://isocpp.org/)
 [![Platform](https://img.shields.io/badge/platform-Codeforces-1f8acb?style=for-the-badge)](https://codeforces.com/)
-[![Solutions](https://img.shields.io/badge/solutions-37-2ea44f?style=for-the-badge)](#-statistics)
+[![Solutions](https://img.shields.io/badge/solutions-38-2ea44f?style=for-the-badge)](#-statistics)
 [![Sync](https://img.shields.io/badge/sync-Codeforces%20extension-8957e5?style=for-the-badge)](#-synchronization)
 
 [**Browse solutions**](#-solution-index) · [**Statistics**](#-statistics) · [**Topics**](#-topics) · [**Codeforces profile**](https://codeforces.com/profile/AmnaIhsan)
@@ -22,8 +22,8 @@
 
 | <sub>ACCEPTED SOLUTIONS</sub> | <sub>PRIMARY LANGUAGE</sub> | <sub>PROBLEM METADATA</sub> |
 |:---:|:---:|:---:|
-| <h2>37</h2> | <h2>C++</h2> | <h2>37/37</h2> |
-| ![Solutions](https://img.shields.io/badge/solutions-37-2ea44f?style=for-the-badge) | ![Language](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge) | ![Metadata](https://img.shields.io/badge/metadata-matched-8957e5?style=for-the-badge) |
+| <h2>38</h2> | <h2>C++</h2> | <h2>38/38</h2> |
+| ![Solutions](https://img.shields.io/badge/solutions-38-2ea44f?style=for-the-badge) | ![Language](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge) | ![Metadata](https://img.shields.io/badge/metadata-matched-8957e5?style=for-the-badge) |
 
 </div>
 
@@ -31,7 +31,7 @@
 
 | Codeforces rating | Solutions |
 |:--|--:|
-| 800 | 36 |
+| 800 | 37 |
 | 900–1199 | 1 |
 | 1200–1399 | 0 |
 | 1400+ | 0 |
@@ -40,7 +40,7 @@
 
 | Topic | Problems |
 |:--|--:|
-| Implementation | 25 |
+| Implementation | 26 |
 | Strings | 11 |
 | Math | 9 |
 | Brute Force | 8 |
@@ -95,9 +95,10 @@
 | 32 | [Candies and Two Sisters](https://codeforces.com/problemset/problem/1335/A) | 1335 | 800 | Math | [C++](1335A_Candies_and_Two_Sisters.cpp) |
 | 33 | [Subtract Operation](https://codeforces.com/problemset/problem/1656/B) | 1656 | 1100 | Data Structures, Greedy, Math, Two Pointers | [C++](1656B_Subtract_Operation.cpp) |
 | 34 | [Division?](https://codeforces.com/problemset/problem/1669/A) | 1669 | 800 | Implementation | [C++](1669A_Division.cpp) |
-| 35 | [YES or YES?](https://codeforces.com/problemset/problem/1703/A) | 1703 | 800 | Brute Force, Implementation, Strings | [C++](1703A_YES_or_YES.cpp) |
-| 36 | [Sum](https://codeforces.com/problemset/problem/1742/A) | 1742 | 800 | Implementation | [C++](1742A_Sum.cpp) |
-| 37 | [Game with Integers](https://codeforces.com/problemset/problem/1899/A) | 1899 | 800 | Games, Math, Number Theory | [C++](1899A_Game_with_Integers.cpp) |
+| 35 | [Lucky?](https://codeforces.com/problemset/problem/1676/A) | 1676 | 800 | Implementation | [C++](1676A_Lucky.cpp) |
+| 36 | [YES or YES?](https://codeforces.com/problemset/problem/1703/A) | 1703 | 800 | Brute Force, Implementation, Strings | [C++](1703A_YES_or_YES.cpp) |
+| 37 | [Sum](https://codeforces.com/problemset/problem/1742/A) | 1742 | 800 | Implementation | [C++](1742A_Sum.cpp) |
+| 38 | [Game with Integers](https://codeforces.com/problemset/problem/1899/A) | 1899 | 800 | Games, Math, Number Theory | [C++](1899A_Game_with_Integers.cpp) |
 <!-- SOLUTIONS:END -->
 
 ## 📚 Topics
@@ -158,7 +159,7 @@
 </details>
 
 <details>
-<summary><b>Implementation</b> (25)</summary>
+<summary><b>Implementation</b> (26)</summary>
 
 - [Anton and Danik](734A_Anton_and_Danik.cpp)
 - [Anton and Letters](443A_Anton_and_Letters.cpp)
@@ -176,6 +177,7 @@
 - [In Search of an Easy Problem](1030A_In_Search_of_an_Easy_Problem.cpp)
 - [Insomnia cure](148A_Insomnia_cure.cpp)
 - [Is your horseshoe on the other hoof?](228A_Is_your_horseshoe_on_the_other_hoof.cpp)
+- [Lucky?](1676A_Lucky.cpp)
 - [Nearly Lucky Number](110A_Nearly_Lucky_Number.cpp)
 - [Pangram](520A_Pangram.cpp)
 - [Petya and Strings](112A_Petya_and_Strings.cpp)
