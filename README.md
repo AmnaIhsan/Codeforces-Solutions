@@ -6,7 +6,7 @@
 
 [![Language](https://img.shields.io/badge/language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus)](https://isocpp.org/)
 [![Platform](https://img.shields.io/badge/platform-Codeforces-1f8acb?style=for-the-badge)](https://codeforces.com/)
-[![Solutions](https://img.shields.io/badge/solutions-38-2ea44f?style=for-the-badge)](#-statistics)
+[![Solutions](https://img.shields.io/badge/solutions-40-2ea44f?style=for-the-badge)](#-statistics)
 [![Sync](https://img.shields.io/badge/sync-Codeforces%20extension-8957e5?style=for-the-badge)](#-synchronization)
 
 [**Browse solutions**](#-solution-index) · [**Statistics**](#-statistics) · [**Topics**](#-topics) · [**Codeforces profile**](https://codeforces.com/profile/AmnaIhsan)
@@ -22,8 +22,8 @@
 
 | <sub>ACCEPTED SOLUTIONS</sub> | <sub>PRIMARY LANGUAGE</sub> | <sub>PROBLEM METADATA</sub> |
 |:---:|:---:|:---:|
-| <h2>38</h2> | <h2>C++</h2> | <h2>38/38</h2> |
-| ![Solutions](https://img.shields.io/badge/solutions-38-2ea44f?style=for-the-badge) | ![Language](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge) | ![Metadata](https://img.shields.io/badge/metadata-matched-8957e5?style=for-the-badge) |
+| <h2>40</h2> | <h2>C++</h2> | <h2>40/40</h2> |
+| ![Solutions](https://img.shields.io/badge/solutions-40-2ea44f?style=for-the-badge) | ![Language](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge) | ![Metadata](https://img.shields.io/badge/metadata-matched-8957e5?style=for-the-badge) |
 
 </div>
 
@@ -31,7 +31,7 @@
 
 | Codeforces rating | Solutions |
 |:--|--:|
-| 800 | 37 |
+| 800 | 39 |
 | 900–1199 | 1 |
 | 1200–1399 | 0 |
 | 1400+ | 0 |
@@ -40,9 +40,9 @@
 
 | Topic | Problems |
 |:--|--:|
-| Implementation | 26 |
+| Implementation | 28 |
 | Strings | 11 |
-| Math | 9 |
+| Math | 10 |
 | Brute Force | 8 |
 | Greedy | 4 |
 | Constructive Algorithms | 3 |
@@ -98,7 +98,9 @@
 | 35 | [Lucky?](https://codeforces.com/problemset/problem/1676/A) | 1676 | 800 | Implementation | [C++](1676A_Lucky.cpp) |
 | 36 | [YES or YES?](https://codeforces.com/problemset/problem/1703/A) | 1703 | 800 | Brute Force, Implementation, Strings | [C++](1703A_YES_or_YES.cpp) |
 | 37 | [Sum](https://codeforces.com/problemset/problem/1742/A) | 1742 | 800 | Implementation | [C++](1742A_Sum.cpp) |
-| 38 | [Game with Integers](https://codeforces.com/problemset/problem/1899/A) | 1899 | 800 | Games, Math, Number Theory | [C++](1899A_Game_with_Integers.cpp) |
+| 38 | [Plus or Minus](https://codeforces.com/problemset/problem/1807/A) | 1807 | 800 | Implementation | [C++](1807A_Plus_or_Minus.cpp) |
+| 39 | [Game with Integers](https://codeforces.com/problemset/problem/1899/A) | 1899 | 800 | Games, Math, Number Theory | [C++](1899A_Game_with_Integers.cpp) |
+| 40 | [A+B Again?](https://codeforces.com/problemset/problem/1999/A) | 1999 | 800 | Implementation, Math | [C++](1999A_AB_Again.cpp) |
 <!-- SOLUTIONS:END -->
 
 ## 📚 Topics
@@ -159,8 +161,9 @@
 </details>
 
 <details>
-<summary><b>Implementation</b> (26)</summary>
+<summary><b>Implementation</b> (28)</summary>
 
+- [A+B Again?](1999A_AB_Again.cpp)
 - [Anton and Danik](734A_Anton_and_Danik.cpp)
 - [Anton and Letters](443A_Anton_and_Letters.cpp)
 - [Anton and Polyhedrons](785A_Anton_and_Polyhedrons.cpp)
@@ -181,6 +184,7 @@
 - [Nearly Lucky Number](110A_Nearly_Lucky_Number.cpp)
 - [Pangram](520A_Pangram.cpp)
 - [Petya and Strings](112A_Petya_and_Strings.cpp)
+- [Plus or Minus](1807A_Plus_or_Minus.cpp)
 - [Sum](1742A_Sum.cpp)
 - [Translation](41A_Translation.cpp)
 - [Ultra-Fast Mathematician](61A_UltraFast_Mathematician.cpp)
@@ -191,8 +195,9 @@
 </details>
 
 <details>
-<summary><b>Math</b> (9)</summary>
+<summary><b>Math</b> (10)</summary>
 
+- [A+B Again?](1999A_AB_Again.cpp)
 - [Buy a Shovel](732A_Buy_a_Shovel.cpp)
 - [Calculating Function](486A_Calculating_Function.cpp)
 - [Candies and Two Sisters](1335A_Candies_and_Two_Sisters.cpp)
