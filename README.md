@@ -6,7 +6,7 @@
 
 [![Language](https://img.shields.io/badge/language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus)](https://isocpp.org/)
 [![Platform](https://img.shields.io/badge/platform-Codeforces-1f8acb?style=for-the-badge)](https://codeforces.com/)
-[![Solutions](https://img.shields.io/badge/solutions-42-2ea44f?style=for-the-badge)](#-statistics)
+[![Solutions](https://img.shields.io/badge/solutions-43-2ea44f?style=for-the-badge)](#-statistics)
 [![Sync](https://img.shields.io/badge/sync-Codeforces%20extension-8957e5?style=for-the-badge)](#-synchronization)
 
 [**Browse solutions**](#-solution-index) · [**Statistics**](#-statistics) · [**Topics**](#-topics) · [**Codeforces profile**](https://codeforces.com/profile/AmnaIhsan)
@@ -22,8 +22,8 @@
 
 | <sub>ACCEPTED SOLUTIONS</sub> | <sub>PRIMARY LANGUAGE</sub> | <sub>PROBLEM METADATA</sub> |
 |:---:|:---:|:---:|
-| <h2>42</h2> | <h2>C++</h2> | <h2>42/42</h2> |
-| ![Solutions](https://img.shields.io/badge/solutions-42-2ea44f?style=for-the-badge) | ![Language](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge) | ![Metadata](https://img.shields.io/badge/metadata-matched-8957e5?style=for-the-badge) |
+| <h2>43</h2> | <h2>C++</h2> | <h2>43/43</h2> |
+| ![Solutions](https://img.shields.io/badge/solutions-43-2ea44f?style=for-the-badge) | ![Language](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge) | ![Metadata](https://img.shields.io/badge/metadata-matched-8957e5?style=for-the-badge) |
 
 </div>
 
@@ -31,7 +31,7 @@
 
 | Codeforces rating | Solutions |
 |:--|--:|
-| 800 | 41 |
+| 800 | 42 |
 | 900–1199 | 1 |
 | 1200–1399 | 0 |
 | 1400+ | 0 |
@@ -40,9 +40,9 @@
 
 | Topic | Problems |
 |:--|--:|
-| Implementation | 30 |
+| Implementation | 31 |
+| Strings | 12 |
 | Math | 11 |
-| Strings | 11 |
 | Brute Force | 8 |
 | Greedy | 4 |
 | Constructive Algorithms | 3 |
@@ -99,10 +99,11 @@
 | 36 | [Lucky?](https://codeforces.com/problemset/problem/1676/A) | 1676 | 800 | Implementation | [C++](1676A_Lucky.cpp) |
 | 37 | [YES or YES?](https://codeforces.com/problemset/problem/1703/A) | 1703 | 800 | Brute Force, Implementation, Strings | [C++](1703A_YES_or_YES.cpp) |
 | 38 | [Sum](https://codeforces.com/problemset/problem/1742/A) | 1742 | 800 | Implementation | [C++](1742A_Sum.cpp) |
-| 39 | [Plus or Minus](https://codeforces.com/problemset/problem/1807/A) | 1807 | 800 | Implementation | [C++](1807A_Plus_or_Minus.cpp) |
-| 40 | [Blank Space](https://codeforces.com/problemset/problem/1829/B) | 1829 | 800 | Implementation | [C++](1829B_Blank_Space.cpp) |
-| 41 | [Game with Integers](https://codeforces.com/problemset/problem/1899/A) | 1899 | 800 | Games, Math, Number Theory | [C++](1899A_Game_with_Integers.cpp) |
-| 42 | [A+B Again?](https://codeforces.com/problemset/problem/1999/A) | 1999 | 800 | Implementation, Math | [C++](1999A_AB_Again.cpp) |
+| 39 | [Codeforces Checking](https://codeforces.com/problemset/problem/1791/A) | 1791 | 800 | Implementation, Strings | [C++](1791A_Codeforces_Checking.cpp) |
+| 40 | [Plus or Minus](https://codeforces.com/problemset/problem/1807/A) | 1807 | 800 | Implementation | [C++](1807A_Plus_or_Minus.cpp) |
+| 41 | [Blank Space](https://codeforces.com/problemset/problem/1829/B) | 1829 | 800 | Implementation | [C++](1829B_Blank_Space.cpp) |
+| 42 | [Game with Integers](https://codeforces.com/problemset/problem/1899/A) | 1899 | 800 | Games, Math, Number Theory | [C++](1899A_Game_with_Integers.cpp) |
+| 43 | [A+B Again?](https://codeforces.com/problemset/problem/1999/A) | 1999 | 800 | Implementation, Math | [C++](1999A_AB_Again.cpp) |
 <!-- SOLUTIONS:END -->
 
 ## 📚 Topics
@@ -163,7 +164,7 @@
 </details>
 
 <details>
-<summary><b>Implementation</b> (30)</summary>
+<summary><b>Implementation</b> (31)</summary>
 
 - [A+B Again?](1999A_AB_Again.cpp)
 - [Anton and Danik](734A_Anton_and_Danik.cpp)
@@ -175,6 +176,7 @@
 - [Boy or Girl](236A_Boy_or_Girl.cpp)
 - [Buy a Shovel](732A_Buy_a_Shovel.cpp)
 - [Calculating Function](486A_Calculating_Function.cpp)
+- [Codeforces Checking](1791A_Codeforces_Checking.cpp)
 - [Division?](1669A_Division.cpp)
 - [Drinks](200B_Drinks.cpp)
 - [George and Accommodation](467A_George_and_Accommodation.cpp)
@@ -231,11 +233,12 @@
 </details>
 
 <details>
-<summary><b>Strings</b> (11)</summary>
+<summary><b>Strings</b> (12)</summary>
 
 - [Anton and Danik](734A_Anton_and_Danik.cpp)
 - [Anton and Polyhedrons](785A_Anton_and_Polyhedrons.cpp)
 - [Boy or Girl](236A_Boy_or_Girl.cpp)
+- [Codeforces Checking](1791A_Codeforces_Checking.cpp)
 - [Helpful Maths](339A_Helpful_Maths.cpp)
 - [Pangram](520A_Pangram.cpp)
 - [Petya and Strings](112A_Petya_and_Strings.cpp)
