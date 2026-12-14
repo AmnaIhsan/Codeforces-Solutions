@@ -6,7 +6,7 @@
 
 [![Language](https://img.shields.io/badge/language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus)](https://isocpp.org/)
 [![Platform](https://img.shields.io/badge/platform-Codeforces-1f8acb?style=for-the-badge)](https://codeforces.com/)
-[![Solutions](https://img.shields.io/badge/solutions-45-2ea44f?style=for-the-badge)](#-statistics)
+[![Solutions](https://img.shields.io/badge/solutions-46-2ea44f?style=for-the-badge)](#-statistics)
 [![Sync](https://img.shields.io/badge/sync-Codeforces%20extension-8957e5?style=for-the-badge)](#-synchronization)
 
 [**Browse solutions**](#-solution-index) · [**Statistics**](#-statistics) · [**Topics**](#-topics) · [**Codeforces profile**](https://codeforces.com/profile/AmnaIhsan)
@@ -22,8 +22,8 @@
 
 | <sub>ACCEPTED SOLUTIONS</sub> | <sub>PRIMARY LANGUAGE</sub> | <sub>PROBLEM METADATA</sub> |
 |:---:|:---:|:---:|
-| <h2>45</h2> | <h2>C++</h2> | <h2>45/45</h2> |
-| ![Solutions](https://img.shields.io/badge/solutions-45-2ea44f?style=for-the-badge) | ![Language](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge) | ![Metadata](https://img.shields.io/badge/metadata-matched-8957e5?style=for-the-badge) |
+| <h2>46</h2> | <h2>C++</h2> | <h2>46/46</h2> |
+| ![Solutions](https://img.shields.io/badge/solutions-46-2ea44f?style=for-the-badge) | ![Language](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge) | ![Metadata](https://img.shields.io/badge/metadata-matched-8957e5?style=for-the-badge) |
 
 </div>
 
@@ -31,7 +31,7 @@
 
 | Codeforces rating | Solutions |
 |:--|--:|
-| 800 | 44 |
+| 800 | 45 |
 | 900–1199 | 1 |
 | 1200–1399 | 0 |
 | 1400+ | 0 |
@@ -41,9 +41,9 @@
 | Topic | Problems |
 |:--|--:|
 | Implementation | 33 |
+| Math | 12 |
 | Strings | 12 |
-| Math | 11 |
-| Brute Force | 8 |
+| Brute Force | 9 |
 | Greedy | 4 |
 | Constructive Algorithms | 3 |
 | Number Theory | 2 |
@@ -108,6 +108,7 @@
 | 43 | [Game with Integers](https://codeforces.com/problemset/problem/1899/A) | 1899 | 800 | Games, Math, Number Theory | [C++](1899A_Game_with_Integers.cpp) |
 | 44 | [Odd One Out](https://codeforces.com/problemset/problem/1915/A) | 1915 | 800 | Bitmasks, Implementation | [C++](1915A_Odd_One_Out.cpp) |
 | 45 | [A+B Again?](https://codeforces.com/problemset/problem/1999/A) | 1999 | 800 | Implementation, Math | [C++](1999A_AB_Again.cpp) |
+| 46 | [Minimize!](https://codeforces.com/problemset/problem/2009/A) | 2009 | 800 | Brute Force, Math | [C++](2009A_Minimize.cpp) |
 <!-- SOLUTIONS:END -->
 
 ## 📚 Topics
@@ -121,13 +122,14 @@
 </details>
 
 <details>
-<summary><b>Brute Force</b> (8)</summary>
+<summary><b>Brute Force</b> (9)</summary>
 
 - [Beautiful Year](271A_Beautiful_Year.cpp)
 - [Boy or Girl](236A_Boy_or_Girl.cpp)
 - [Buy a Shovel](732A_Buy_a_Shovel.cpp)
 - [Games](268A_Games.cpp)
 - [I_love_\%username\%](155A_Iloveusername.cpp)
+- [Minimize!](2009A_Minimize.cpp)
 - [Team](231A_Team.cpp)
 - [Watermelon](4A_Watermelon.cpp)
 - [YES or YES?](1703A_YES_or_YES.cpp)
@@ -221,7 +223,7 @@
 </details>
 
 <details>
-<summary><b>Math</b> (11)</summary>
+<summary><b>Math</b> (12)</summary>
 
 - [A+B Again?](1999A_AB_Again.cpp)
 - [Buy a Shovel](732A_Buy_a_Shovel.cpp)
@@ -231,6 +233,7 @@
 - [Drinks](200B_Drinks.cpp)
 - [Game with Integers](1899A_Game_with_Integers.cpp)
 - [Insomnia cure](148A_Insomnia_cure.cpp)
+- [Minimize!](2009A_Minimize.cpp)
 - [Subtract Operation](1656B_Subtract_Operation.cpp)
 - [Vasya the Hipster](581A_Vasya_the_Hipster.cpp)
 - [Watermelon](4A_Watermelon.cpp)
