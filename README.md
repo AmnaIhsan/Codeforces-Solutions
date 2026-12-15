@@ -6,7 +6,7 @@
 
 [![Language](https://img.shields.io/badge/language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus)](https://isocpp.org/)
 [![Platform](https://img.shields.io/badge/platform-Codeforces-1f8acb?style=for-the-badge)](https://codeforces.com/)
-[![Solutions](https://img.shields.io/badge/solutions-46-2ea44f?style=for-the-badge)](#-statistics)
+[![Solutions](https://img.shields.io/badge/solutions-47-2ea44f?style=for-the-badge)](#-statistics)
 [![Sync](https://img.shields.io/badge/sync-Codeforces%20extension-8957e5?style=for-the-badge)](#-synchronization)
 
 [**Browse solutions**](#-solution-index) · [**Statistics**](#-statistics) · [**Topics**](#-topics) · [**Codeforces profile**](https://codeforces.com/profile/AmnaIhsan)
@@ -22,8 +22,8 @@
 
 | <sub>ACCEPTED SOLUTIONS</sub> | <sub>PRIMARY LANGUAGE</sub> | <sub>PROBLEM METADATA</sub> |
 |:---:|:---:|:---:|
-| <h2>46</h2> | <h2>C++</h2> | <h2>46/46</h2> |
-| ![Solutions](https://img.shields.io/badge/solutions-46-2ea44f?style=for-the-badge) | ![Language](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge) | ![Metadata](https://img.shields.io/badge/metadata-matched-8957e5?style=for-the-badge) |
+| <h2>47</h2> | <h2>C++</h2> | <h2>47/47</h2> |
+| ![Solutions](https://img.shields.io/badge/solutions-47-2ea44f?style=for-the-badge) | ![Language](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge) | ![Metadata](https://img.shields.io/badge/metadata-matched-8957e5?style=for-the-badge) |
 
 </div>
 
@@ -31,7 +31,7 @@
 
 | Codeforces rating | Solutions |
 |:--|--:|
-| 800 | 45 |
+| 800 | 46 |
 | 900–1199 | 1 |
 | 1200–1399 | 0 |
 | 1400+ | 0 |
@@ -40,7 +40,7 @@
 
 | Topic | Problems |
 |:--|--:|
-| Implementation | 33 |
+| Implementation | 34 |
 | Math | 12 |
 | Strings | 12 |
 | Brute Force | 9 |
@@ -97,18 +97,19 @@
 | 32 | [In Search of an Easy Problem](https://codeforces.com/problemset/problem/1030/A) | 1030 | 800 | Implementation | [C++](1030A_In_Search_of_an_Easy_Problem.cpp) |
 | 33 | [Divisibility Problem](https://codeforces.com/problemset/problem/1328/A) | 1328 | 800 | Math | [C++](1328A_Divisibility_Problem.cpp) |
 | 34 | [Candies and Two Sisters](https://codeforces.com/problemset/problem/1335/A) | 1335 | 800 | Math | [C++](1335A_Candies_and_Two_Sisters.cpp) |
-| 35 | [Subtract Operation](https://codeforces.com/problemset/problem/1656/B) | 1656 | 1100 | Data Structures, Greedy, Math, Two Pointers | [C++](1656B_Subtract_Operation.cpp) |
-| 36 | [Division?](https://codeforces.com/problemset/problem/1669/A) | 1669 | 800 | Implementation | [C++](1669A_Division.cpp) |
-| 37 | [Lucky?](https://codeforces.com/problemset/problem/1676/A) | 1676 | 800 | Implementation | [C++](1676A_Lucky.cpp) |
-| 38 | [YES or YES?](https://codeforces.com/problemset/problem/1703/A) | 1703 | 800 | Brute Force, Implementation, Strings | [C++](1703A_YES_or_YES.cpp) |
-| 39 | [Sum](https://codeforces.com/problemset/problem/1742/A) | 1742 | 800 | Implementation | [C++](1742A_Sum.cpp) |
-| 40 | [Codeforces Checking](https://codeforces.com/problemset/problem/1791/A) | 1791 | 800 | Implementation, Strings | [C++](1791A_Codeforces_Checking.cpp) |
-| 41 | [Plus or Minus](https://codeforces.com/problemset/problem/1807/A) | 1807 | 800 | Implementation | [C++](1807A_Plus_or_Minus.cpp) |
-| 42 | [Blank Space](https://codeforces.com/problemset/problem/1829/B) | 1829 | 800 | Implementation | [C++](1829B_Blank_Space.cpp) |
-| 43 | [Game with Integers](https://codeforces.com/problemset/problem/1899/A) | 1899 | 800 | Games, Math, Number Theory | [C++](1899A_Game_with_Integers.cpp) |
-| 44 | [Odd One Out](https://codeforces.com/problemset/problem/1915/A) | 1915 | 800 | Bitmasks, Implementation | [C++](1915A_Odd_One_Out.cpp) |
-| 45 | [A+B Again?](https://codeforces.com/problemset/problem/1999/A) | 1999 | 800 | Implementation, Math | [C++](1999A_AB_Again.cpp) |
-| 46 | [Minimize!](https://codeforces.com/problemset/problem/2009/A) | 2009 | 800 | Brute Force, Math | [C++](2009A_Minimize.cpp) |
+| 35 | [Dislike of Threes](https://codeforces.com/problemset/problem/1560/A) | 1560 | 800 | Implementation | [C++](1560A_Dislike_of_Threes.cpp) |
+| 36 | [Subtract Operation](https://codeforces.com/problemset/problem/1656/B) | 1656 | 1100 | Data Structures, Greedy, Math, Two Pointers | [C++](1656B_Subtract_Operation.cpp) |
+| 37 | [Division?](https://codeforces.com/problemset/problem/1669/A) | 1669 | 800 | Implementation | [C++](1669A_Division.cpp) |
+| 38 | [Lucky?](https://codeforces.com/problemset/problem/1676/A) | 1676 | 800 | Implementation | [C++](1676A_Lucky.cpp) |
+| 39 | [YES or YES?](https://codeforces.com/problemset/problem/1703/A) | 1703 | 800 | Brute Force, Implementation, Strings | [C++](1703A_YES_or_YES.cpp) |
+| 40 | [Sum](https://codeforces.com/problemset/problem/1742/A) | 1742 | 800 | Implementation | [C++](1742A_Sum.cpp) |
+| 41 | [Codeforces Checking](https://codeforces.com/problemset/problem/1791/A) | 1791 | 800 | Implementation, Strings | [C++](1791A_Codeforces_Checking.cpp) |
+| 42 | [Plus or Minus](https://codeforces.com/problemset/problem/1807/A) | 1807 | 800 | Implementation | [C++](1807A_Plus_or_Minus.cpp) |
+| 43 | [Blank Space](https://codeforces.com/problemset/problem/1829/B) | 1829 | 800 | Implementation | [C++](1829B_Blank_Space.cpp) |
+| 44 | [Game with Integers](https://codeforces.com/problemset/problem/1899/A) | 1899 | 800 | Games, Math, Number Theory | [C++](1899A_Game_with_Integers.cpp) |
+| 45 | [Odd One Out](https://codeforces.com/problemset/problem/1915/A) | 1915 | 800 | Bitmasks, Implementation | [C++](1915A_Odd_One_Out.cpp) |
+| 46 | [A+B Again?](https://codeforces.com/problemset/problem/1999/A) | 1999 | 800 | Implementation, Math | [C++](1999A_AB_Again.cpp) |
+| 47 | [Minimize!](https://codeforces.com/problemset/problem/2009/A) | 2009 | 800 | Brute Force, Math | [C++](2009A_Minimize.cpp) |
 <!-- SOLUTIONS:END -->
 
 ## 📚 Topics
@@ -184,7 +185,7 @@
 </details>
 
 <details>
-<summary><b>Implementation</b> (33)</summary>
+<summary><b>Implementation</b> (34)</summary>
 
 - [A+B Again?](1999A_AB_Again.cpp)
 - [Anton and Danik](734A_Anton_and_Danik.cpp)
@@ -198,6 +199,7 @@
 - [Buy a Shovel](732A_Buy_a_Shovel.cpp)
 - [Calculating Function](486A_Calculating_Function.cpp)
 - [Codeforces Checking](1791A_Codeforces_Checking.cpp)
+- [Dislike of Threes](1560A_Dislike_of_Threes.cpp)
 - [Division?](1669A_Division.cpp)
 - [Drinks](200B_Drinks.cpp)
 - [George and Accommodation](467A_George_and_Accommodation.cpp)
