@@ -6,7 +6,7 @@
 
 [![Language](https://img.shields.io/badge/language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus)](https://isocpp.org/)
 [![Platform](https://img.shields.io/badge/platform-Codeforces-1f8acb?style=for-the-badge)](https://codeforces.com/)
-[![Solutions](https://img.shields.io/badge/solutions-47-2ea44f?style=for-the-badge)](#-statistics)
+[![Solutions](https://img.shields.io/badge/solutions-48-2ea44f?style=for-the-badge)](#-statistics)
 [![Sync](https://img.shields.io/badge/sync-Codeforces%20extension-8957e5?style=for-the-badge)](#-synchronization)
 
 [**Browse solutions**](#-solution-index) · [**Statistics**](#-statistics) · [**Topics**](#-topics) · [**Codeforces profile**](https://codeforces.com/profile/AmnaIhsan)
@@ -22,8 +22,8 @@
 
 | <sub>ACCEPTED SOLUTIONS</sub> | <sub>PRIMARY LANGUAGE</sub> | <sub>PROBLEM METADATA</sub> |
 |:---:|:---:|:---:|
-| <h2>47</h2> | <h2>C++</h2> | <h2>47/47</h2> |
-| ![Solutions](https://img.shields.io/badge/solutions-47-2ea44f?style=for-the-badge) | ![Language](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge) | ![Metadata](https://img.shields.io/badge/metadata-matched-8957e5?style=for-the-badge) |
+| <h2>48</h2> | <h2>C++</h2> | <h2>48/48</h2> |
+| ![Solutions](https://img.shields.io/badge/solutions-48-2ea44f?style=for-the-badge) | ![Language](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge) | ![Metadata](https://img.shields.io/badge/metadata-matched-8957e5?style=for-the-badge) |
 
 </div>
 
@@ -31,7 +31,7 @@
 
 | Codeforces rating | Solutions |
 |:--|--:|
-| 800 | 46 |
+| 800 | 47 |
 | 900–1199 | 1 |
 | 1200–1399 | 0 |
 | 1400+ | 0 |
@@ -40,9 +40,9 @@
 
 | Topic | Problems |
 |:--|--:|
-| Implementation | 34 |
+| Implementation | 35 |
+| Strings | 13 |
 | Math | 12 |
-| Strings | 12 |
 | Brute Force | 9 |
 | Greedy | 4 |
 | Constructive Algorithms | 3 |
@@ -108,8 +108,9 @@
 | 43 | [Blank Space](https://codeforces.com/problemset/problem/1829/B) | 1829 | 800 | Implementation | [C++](1829B_Blank_Space.cpp) |
 | 44 | [Game with Integers](https://codeforces.com/problemset/problem/1899/A) | 1899 | 800 | Games, Math, Number Theory | [C++](1899A_Game_with_Integers.cpp) |
 | 45 | [Odd One Out](https://codeforces.com/problemset/problem/1915/A) | 1915 | 800 | Bitmasks, Implementation | [C++](1915A_Odd_One_Out.cpp) |
-| 46 | [A+B Again?](https://codeforces.com/problemset/problem/1999/A) | 1999 | 800 | Implementation, Math | [C++](1999A_AB_Again.cpp) |
-| 47 | [Minimize!](https://codeforces.com/problemset/problem/2009/A) | 2009 | 800 | Brute Force, Math | [C++](2009A_Minimize.cpp) |
+| 46 | [Creating Words](https://codeforces.com/problemset/problem/1985/A) | 1985 | 800 | Implementation, Strings | [C++](1985A_Creating_Words.cpp) |
+| 47 | [A+B Again?](https://codeforces.com/problemset/problem/1999/A) | 1999 | 800 | Implementation, Math | [C++](1999A_AB_Again.cpp) |
+| 48 | [Minimize!](https://codeforces.com/problemset/problem/2009/A) | 2009 | 800 | Brute Force, Math | [C++](2009A_Minimize.cpp) |
 <!-- SOLUTIONS:END -->
 
 ## 📚 Topics
@@ -185,7 +186,7 @@
 </details>
 
 <details>
-<summary><b>Implementation</b> (34)</summary>
+<summary><b>Implementation</b> (35)</summary>
 
 - [A+B Again?](1999A_AB_Again.cpp)
 - [Anton and Danik](734A_Anton_and_Danik.cpp)
@@ -199,6 +200,7 @@
 - [Buy a Shovel](732A_Buy_a_Shovel.cpp)
 - [Calculating Function](486A_Calculating_Function.cpp)
 - [Codeforces Checking](1791A_Codeforces_Checking.cpp)
+- [Creating Words](1985A_Creating_Words.cpp)
 - [Dislike of Threes](1560A_Dislike_of_Threes.cpp)
 - [Division?](1669A_Division.cpp)
 - [Drinks](200B_Drinks.cpp)
@@ -258,12 +260,13 @@
 </details>
 
 <details>
-<summary><b>Strings</b> (12)</summary>
+<summary><b>Strings</b> (13)</summary>
 
 - [Anton and Danik](734A_Anton_and_Danik.cpp)
 - [Anton and Polyhedrons](785A_Anton_and_Polyhedrons.cpp)
 - [Boy or Girl](236A_Boy_or_Girl.cpp)
 - [Codeforces Checking](1791A_Codeforces_Checking.cpp)
+- [Creating Words](1985A_Creating_Words.cpp)
 - [Helpful Maths](339A_Helpful_Maths.cpp)
 - [Pangram](520A_Pangram.cpp)
 - [Petya and Strings](112A_Petya_and_Strings.cpp)
