@@ -6,7 +6,7 @@
 
 [![Language](https://img.shields.io/badge/language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus)](https://isocpp.org/)
 [![Platform](https://img.shields.io/badge/platform-Codeforces-1f8acb?style=for-the-badge)](https://codeforces.com/)
-[![Solutions](https://img.shields.io/badge/solutions-49-2ea44f?style=for-the-badge)](#-statistics)
+[![Solutions](https://img.shields.io/badge/solutions-50-2ea44f?style=for-the-badge)](#-statistics)
 [![Sync](https://img.shields.io/badge/sync-Codeforces%20extension-8957e5?style=for-the-badge)](#-synchronization)
 
 [**Browse solutions**](#-solution-index) · [**Statistics**](#-statistics) · [**Topics**](#-topics) · [**Codeforces profile**](https://codeforces.com/profile/AmnaIhsan)
@@ -22,8 +22,8 @@
 
 | <sub>ACCEPTED SOLUTIONS</sub> | <sub>PRIMARY LANGUAGE</sub> | <sub>PROBLEM METADATA</sub> |
 |:---:|:---:|:---:|
-| <h2>49</h2> | <h2>C++</h2> | <h2>49/49</h2> |
-| ![Solutions](https://img.shields.io/badge/solutions-49-2ea44f?style=for-the-badge) | ![Language](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge) | ![Metadata](https://img.shields.io/badge/metadata-matched-8957e5?style=for-the-badge) |
+| <h2>50</h2> | <h2>C++</h2> | <h2>50/50</h2> |
+| ![Solutions](https://img.shields.io/badge/solutions-50-2ea44f?style=for-the-badge) | ![Language](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge) | ![Metadata](https://img.shields.io/badge/metadata-matched-8957e5?style=for-the-badge) |
 
 </div>
 
@@ -31,7 +31,7 @@
 
 | Codeforces rating | Solutions |
 |:--|--:|
-| 800 | 48 |
+| 800 | 49 |
 | 900–1199 | 1 |
 | 1200–1399 | 0 |
 | 1400+ | 0 |
@@ -40,19 +40,19 @@
 
 | Topic | Problems |
 |:--|--:|
-| Implementation | 36 |
+| Implementation | 37 |
 | Strings | 13 |
 | Math | 12 |
 | Brute Force | 10 |
 | Greedy | 4 |
 | Constructive Algorithms | 3 |
 | Number Theory | 2 |
+| Sorting | 2 |
 | Bitmasks | 1 |
 | Data Structures | 1 |
 | Dynamic Programming | 1 |
 | Expression Parsing | 1 |
 | Games | 1 |
-| Sorting | 1 |
 | Two Pointers | 1 |
 
 <sub>Generated from repository C++ files and the Codeforces Problemset API. Topic totals overlap when a problem has multiple tags.</sub>
@@ -106,12 +106,13 @@
 | 41 | [Codeforces Checking](https://codeforces.com/problemset/problem/1791/A) | 1791 | 800 | Implementation, Strings | [C++](1791A_Codeforces_Checking.cpp) |
 | 42 | [Plus or Minus](https://codeforces.com/problemset/problem/1807/A) | 1807 | 800 | Implementation | [C++](1807A_Plus_or_Minus.cpp) |
 | 43 | [Blank Space](https://codeforces.com/problemset/problem/1829/B) | 1829 | 800 | Implementation | [C++](1829B_Blank_Space.cpp) |
-| 44 | [Short Sort](https://codeforces.com/problemset/problem/1873/A) | 1873 | 800 | Brute Force, Implementation | [C++](1873A_Short_Sort.cpp) |
-| 45 | [Game with Integers](https://codeforces.com/problemset/problem/1899/A) | 1899 | 800 | Games, Math, Number Theory | [C++](1899A_Game_with_Integers.cpp) |
-| 46 | [Odd One Out](https://codeforces.com/problemset/problem/1915/A) | 1915 | 800 | Bitmasks, Implementation | [C++](1915A_Odd_One_Out.cpp) |
-| 47 | [Creating Words](https://codeforces.com/problemset/problem/1985/A) | 1985 | 800 | Implementation, Strings | [C++](1985A_Creating_Words.cpp) |
-| 48 | [A+B Again?](https://codeforces.com/problemset/problem/1999/A) | 1999 | 800 | Implementation, Math | [C++](1999A_AB_Again.cpp) |
-| 49 | [Minimize!](https://codeforces.com/problemset/problem/2009/A) | 2009 | 800 | Brute Force, Math | [C++](2009A_Minimize.cpp) |
+| 44 | [To My Critics](https://codeforces.com/problemset/problem/1850/A) | 1850 | 800 | Implementation, Sorting | [C++](1850A_To_My_Critics.cpp) |
+| 45 | [Short Sort](https://codeforces.com/problemset/problem/1873/A) | 1873 | 800 | Brute Force, Implementation | [C++](1873A_Short_Sort.cpp) |
+| 46 | [Game with Integers](https://codeforces.com/problemset/problem/1899/A) | 1899 | 800 | Games, Math, Number Theory | [C++](1899A_Game_with_Integers.cpp) |
+| 47 | [Odd One Out](https://codeforces.com/problemset/problem/1915/A) | 1915 | 800 | Bitmasks, Implementation | [C++](1915A_Odd_One_Out.cpp) |
+| 48 | [Creating Words](https://codeforces.com/problemset/problem/1985/A) | 1985 | 800 | Implementation, Strings | [C++](1985A_Creating_Words.cpp) |
+| 49 | [A+B Again?](https://codeforces.com/problemset/problem/1999/A) | 1999 | 800 | Implementation, Math | [C++](1999A_AB_Again.cpp) |
+| 50 | [Minimize!](https://codeforces.com/problemset/problem/2009/A) | 2009 | 800 | Brute Force, Math | [C++](2009A_Minimize.cpp) |
 <!-- SOLUTIONS:END -->
 
 ## 📚 Topics
@@ -188,7 +189,7 @@
 </details>
 
 <details>
-<summary><b>Implementation</b> (36)</summary>
+<summary><b>Implementation</b> (37)</summary>
 
 - [A+B Again?](1999A_AB_Again.cpp)
 - [Anton and Danik](734A_Anton_and_Danik.cpp)
@@ -220,6 +221,7 @@
 - [Plus or Minus](1807A_Plus_or_Minus.cpp)
 - [Short Sort](1873A_Short_Sort.cpp)
 - [Sum](1742A_Sum.cpp)
+- [To My Critics](1850A_To_My_Critics.cpp)
 - [Translation](41A_Translation.cpp)
 - [Ultra-Fast Mathematician](61A_UltraFast_Mathematician.cpp)
 - [Vasya the Hipster](581A_Vasya_the_Hipster.cpp)
@@ -256,9 +258,10 @@
 </details>
 
 <details>
-<summary><b>Sorting</b> (1)</summary>
+<summary><b>Sorting</b> (2)</summary>
 
 - [Helpful Maths](339A_Helpful_Maths.cpp)
+- [To My Critics](1850A_To_My_Critics.cpp)
 
 </details>
 
