@@ -6,7 +6,7 @@
 
 [![Language](https://img.shields.io/badge/language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus)](https://isocpp.org/)
 [![Platform](https://img.shields.io/badge/platform-Codeforces-1f8acb?style=for-the-badge)](https://codeforces.com/)
-[![Solutions](https://img.shields.io/badge/solutions-50-2ea44f?style=for-the-badge)](#-statistics)
+[![Solutions](https://img.shields.io/badge/solutions-51-2ea44f?style=for-the-badge)](#-statistics)
 [![Sync](https://img.shields.io/badge/sync-Codeforces%20extension-8957e5?style=for-the-badge)](#-synchronization)
 
 [**Browse solutions**](#-solution-index) · [**Statistics**](#-statistics) · [**Topics**](#-topics) · [**Codeforces profile**](https://codeforces.com/profile/AmnaIhsan)
@@ -22,8 +22,8 @@
 
 | <sub>ACCEPTED SOLUTIONS</sub> | <sub>PRIMARY LANGUAGE</sub> | <sub>PROBLEM METADATA</sub> |
 |:---:|:---:|:---:|
-| <h2>50</h2> | <h2>C++</h2> | <h2>50/50</h2> |
-| ![Solutions](https://img.shields.io/badge/solutions-50-2ea44f?style=for-the-badge) | ![Language](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge) | ![Metadata](https://img.shields.io/badge/metadata-matched-8957e5?style=for-the-badge) |
+| <h2>51</h2> | <h2>C++</h2> | <h2>51/51</h2> |
+| ![Solutions](https://img.shields.io/badge/solutions-51-2ea44f?style=for-the-badge) | ![Language](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge) | ![Metadata](https://img.shields.io/badge/metadata-matched-8957e5?style=for-the-badge) |
 
 </div>
 
@@ -31,7 +31,7 @@
 
 | Codeforces rating | Solutions |
 |:--|--:|
-| 800 | 49 |
+| 800 | 50 |
 | 900–1199 | 1 |
 | 1200–1399 | 0 |
 | 1400+ | 0 |
@@ -40,8 +40,8 @@
 
 | Topic | Problems |
 |:--|--:|
-| Implementation | 37 |
-| Strings | 13 |
+| Implementation | 38 |
+| Strings | 14 |
 | Math | 12 |
 | Brute Force | 10 |
 | Greedy | 4 |
@@ -105,14 +105,15 @@
 | 40 | [Sum](https://codeforces.com/problemset/problem/1742/A) | 1742 | 800 | Implementation | [C++](1742A_Sum.cpp) |
 | 41 | [Codeforces Checking](https://codeforces.com/problemset/problem/1791/A) | 1791 | 800 | Implementation, Strings | [C++](1791A_Codeforces_Checking.cpp) |
 | 42 | [Plus or Minus](https://codeforces.com/problemset/problem/1807/A) | 1807 | 800 | Implementation | [C++](1807A_Plus_or_Minus.cpp) |
-| 43 | [Blank Space](https://codeforces.com/problemset/problem/1829/B) | 1829 | 800 | Implementation | [C++](1829B_Blank_Space.cpp) |
-| 44 | [To My Critics](https://codeforces.com/problemset/problem/1850/A) | 1850 | 800 | Implementation, Sorting | [C++](1850A_To_My_Critics.cpp) |
-| 45 | [Short Sort](https://codeforces.com/problemset/problem/1873/A) | 1873 | 800 | Brute Force, Implementation | [C++](1873A_Short_Sort.cpp) |
-| 46 | [Game with Integers](https://codeforces.com/problemset/problem/1899/A) | 1899 | 800 | Games, Math, Number Theory | [C++](1899A_Game_with_Integers.cpp) |
-| 47 | [Odd One Out](https://codeforces.com/problemset/problem/1915/A) | 1915 | 800 | Bitmasks, Implementation | [C++](1915A_Odd_One_Out.cpp) |
-| 48 | [Creating Words](https://codeforces.com/problemset/problem/1985/A) | 1985 | 800 | Implementation, Strings | [C++](1985A_Creating_Words.cpp) |
-| 49 | [A+B Again?](https://codeforces.com/problemset/problem/1999/A) | 1999 | 800 | Implementation, Math | [C++](1999A_AB_Again.cpp) |
-| 50 | [Minimize!](https://codeforces.com/problemset/problem/2009/A) | 2009 | 800 | Brute Force, Math | [C++](2009A_Minimize.cpp) |
+| 43 | [Love Story](https://codeforces.com/problemset/problem/1829/A) | 1829 | 800 | Implementation, Strings | [C++](1829A_Love_Story.cpp) |
+| 44 | [Blank Space](https://codeforces.com/problemset/problem/1829/B) | 1829 | 800 | Implementation | [C++](1829B_Blank_Space.cpp) |
+| 45 | [To My Critics](https://codeforces.com/problemset/problem/1850/A) | 1850 | 800 | Implementation, Sorting | [C++](1850A_To_My_Critics.cpp) |
+| 46 | [Short Sort](https://codeforces.com/problemset/problem/1873/A) | 1873 | 800 | Brute Force, Implementation | [C++](1873A_Short_Sort.cpp) |
+| 47 | [Game with Integers](https://codeforces.com/problemset/problem/1899/A) | 1899 | 800 | Games, Math, Number Theory | [C++](1899A_Game_with_Integers.cpp) |
+| 48 | [Odd One Out](https://codeforces.com/problemset/problem/1915/A) | 1915 | 800 | Bitmasks, Implementation | [C++](1915A_Odd_One_Out.cpp) |
+| 49 | [Creating Words](https://codeforces.com/problemset/problem/1985/A) | 1985 | 800 | Implementation, Strings | [C++](1985A_Creating_Words.cpp) |
+| 50 | [A+B Again?](https://codeforces.com/problemset/problem/1999/A) | 1999 | 800 | Implementation, Math | [C++](1999A_AB_Again.cpp) |
+| 51 | [Minimize!](https://codeforces.com/problemset/problem/2009/A) | 2009 | 800 | Brute Force, Math | [C++](2009A_Minimize.cpp) |
 <!-- SOLUTIONS:END -->
 
 ## 📚 Topics
@@ -189,7 +190,7 @@
 </details>
 
 <details>
-<summary><b>Implementation</b> (37)</summary>
+<summary><b>Implementation</b> (38)</summary>
 
 - [A+B Again?](1999A_AB_Again.cpp)
 - [Anton and Danik](734A_Anton_and_Danik.cpp)
@@ -213,6 +214,7 @@
 - [In Search of an Easy Problem](1030A_In_Search_of_an_Easy_Problem.cpp)
 - [Insomnia cure](148A_Insomnia_cure.cpp)
 - [Is your horseshoe on the other hoof?](228A_Is_your_horseshoe_on_the_other_hoof.cpp)
+- [Love Story](1829A_Love_Story.cpp)
 - [Lucky?](1676A_Lucky.cpp)
 - [Nearly Lucky Number](110A_Nearly_Lucky_Number.cpp)
 - [Odd One Out](1915A_Odd_One_Out.cpp)
@@ -266,7 +268,7 @@
 </details>
 
 <details>
-<summary><b>Strings</b> (13)</summary>
+<summary><b>Strings</b> (14)</summary>
 
 - [Anton and Danik](734A_Anton_and_Danik.cpp)
 - [Anton and Polyhedrons](785A_Anton_and_Polyhedrons.cpp)
@@ -274,6 +276,7 @@
 - [Codeforces Checking](1791A_Codeforces_Checking.cpp)
 - [Creating Words](1985A_Creating_Words.cpp)
 - [Helpful Maths](339A_Helpful_Maths.cpp)
+- [Love Story](1829A_Love_Story.cpp)
 - [Pangram](520A_Pangram.cpp)
 - [Petya and Strings](112A_Petya_and_Strings.cpp)
 - [Translation](41A_Translation.cpp)
