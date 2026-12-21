@@ -6,7 +6,7 @@
 
 [![Language](https://img.shields.io/badge/language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus)](https://isocpp.org/)
 [![Platform](https://img.shields.io/badge/platform-Codeforces-1f8acb?style=for-the-badge)](https://codeforces.com/)
-[![Solutions](https://img.shields.io/badge/solutions-52-2ea44f?style=for-the-badge)](#-statistics)
+[![Solutions](https://img.shields.io/badge/solutions-53-2ea44f?style=for-the-badge)](#-statistics)
 [![Sync](https://img.shields.io/badge/sync-Codeforces%20extension-8957e5?style=for-the-badge)](#-synchronization)
 
 [**Browse solutions**](#-solution-index) · [**Statistics**](#-statistics) · [**Topics**](#-topics) · [**Codeforces profile**](https://codeforces.com/profile/AmnaIhsan)
@@ -22,8 +22,8 @@
 
 | <sub>ACCEPTED SOLUTIONS</sub> | <sub>PRIMARY LANGUAGE</sub> | <sub>PROBLEM METADATA</sub> |
 |:---:|:---:|:---:|
-| <h2>52</h2> | <h2>C++</h2> | <h2>52/52</h2> |
-| ![Solutions](https://img.shields.io/badge/solutions-52-2ea44f?style=for-the-badge) | ![Language](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge) | ![Metadata](https://img.shields.io/badge/metadata-matched-8957e5?style=for-the-badge) |
+| <h2>53</h2> | <h2>C++</h2> | <h2>53/53</h2> |
+| ![Solutions](https://img.shields.io/badge/solutions-53-2ea44f?style=for-the-badge) | ![Language](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge) | ![Metadata](https://img.shields.io/badge/metadata-matched-8957e5?style=for-the-badge) |
 
 </div>
 
@@ -31,7 +31,7 @@
 
 | Codeforces rating | Solutions |
 |:--|--:|
-| 800 | 51 |
+| 800 | 52 |
 | 900–1199 | 1 |
 | 1200–1399 | 0 |
 | 1400+ | 0 |
@@ -40,7 +40,7 @@
 
 | Topic | Problems |
 |:--|--:|
-| Implementation | 39 |
+| Implementation | 40 |
 | Strings | 14 |
 | Math | 12 |
 | Brute Force | 10 |
@@ -102,19 +102,20 @@
 | 37 | [Division?](https://codeforces.com/problemset/problem/1669/A) | 1669 | 800 | Implementation | [C++](1669A_Division.cpp) |
 | 38 | [Lucky?](https://codeforces.com/problemset/problem/1676/A) | 1676 | 800 | Implementation | [C++](1676A_Lucky.cpp) |
 | 39 | [YES or YES?](https://codeforces.com/problemset/problem/1703/A) | 1703 | 800 | Brute Force, Implementation, Strings | [C++](1703A_YES_or_YES.cpp) |
-| 40 | [Sum](https://codeforces.com/problemset/problem/1742/A) | 1742 | 800 | Implementation | [C++](1742A_Sum.cpp) |
-| 41 | [Codeforces Checking](https://codeforces.com/problemset/problem/1791/A) | 1791 | 800 | Implementation, Strings | [C++](1791A_Codeforces_Checking.cpp) |
-| 42 | [Plus or Minus](https://codeforces.com/problemset/problem/1807/A) | 1807 | 800 | Implementation | [C++](1807A_Plus_or_Minus.cpp) |
-| 43 | [Love Story](https://codeforces.com/problemset/problem/1829/A) | 1829 | 800 | Implementation, Strings | [C++](1829A_Love_Story.cpp) |
-| 44 | [Blank Space](https://codeforces.com/problemset/problem/1829/B) | 1829 | 800 | Implementation | [C++](1829B_Blank_Space.cpp) |
-| 45 | [To My Critics](https://codeforces.com/problemset/problem/1850/A) | 1850 | 800 | Implementation, Sorting | [C++](1850A_To_My_Critics.cpp) |
-| 46 | [Short Sort](https://codeforces.com/problemset/problem/1873/A) | 1873 | 800 | Brute Force, Implementation | [C++](1873A_Short_Sort.cpp) |
-| 47 | [Game with Integers](https://codeforces.com/problemset/problem/1899/A) | 1899 | 800 | Games, Math, Number Theory | [C++](1899A_Game_with_Integers.cpp) |
-| 48 | [Odd One Out](https://codeforces.com/problemset/problem/1915/A) | 1915 | 800 | Bitmasks, Implementation | [C++](1915A_Odd_One_Out.cpp) |
-| 49 | [Stair, Peak, or Neither?](https://codeforces.com/problemset/problem/1950/A) | 1950 | 800 | Implementation | [C++](1950A_Stair_Peak_or_Neither.cpp) |
-| 50 | [Creating Words](https://codeforces.com/problemset/problem/1985/A) | 1985 | 800 | Implementation, Strings | [C++](1985A_Creating_Words.cpp) |
-| 51 | [A+B Again?](https://codeforces.com/problemset/problem/1999/A) | 1999 | 800 | Implementation, Math | [C++](1999A_AB_Again.cpp) |
-| 52 | [Minimize!](https://codeforces.com/problemset/problem/2009/A) | 2009 | 800 | Brute Force, Math | [C++](2009A_Minimize.cpp) |
+| 40 | [Spell Check](https://codeforces.com/problemset/problem/1722/A) | 1722 | 800 | Implementation | [C++](1722A_Spell_Check.cpp) |
+| 41 | [Sum](https://codeforces.com/problemset/problem/1742/A) | 1742 | 800 | Implementation | [C++](1742A_Sum.cpp) |
+| 42 | [Codeforces Checking](https://codeforces.com/problemset/problem/1791/A) | 1791 | 800 | Implementation, Strings | [C++](1791A_Codeforces_Checking.cpp) |
+| 43 | [Plus or Minus](https://codeforces.com/problemset/problem/1807/A) | 1807 | 800 | Implementation | [C++](1807A_Plus_or_Minus.cpp) |
+| 44 | [Love Story](https://codeforces.com/problemset/problem/1829/A) | 1829 | 800 | Implementation, Strings | [C++](1829A_Love_Story.cpp) |
+| 45 | [Blank Space](https://codeforces.com/problemset/problem/1829/B) | 1829 | 800 | Implementation | [C++](1829B_Blank_Space.cpp) |
+| 46 | [To My Critics](https://codeforces.com/problemset/problem/1850/A) | 1850 | 800 | Implementation, Sorting | [C++](1850A_To_My_Critics.cpp) |
+| 47 | [Short Sort](https://codeforces.com/problemset/problem/1873/A) | 1873 | 800 | Brute Force, Implementation | [C++](1873A_Short_Sort.cpp) |
+| 48 | [Game with Integers](https://codeforces.com/problemset/problem/1899/A) | 1899 | 800 | Games, Math, Number Theory | [C++](1899A_Game_with_Integers.cpp) |
+| 49 | [Odd One Out](https://codeforces.com/problemset/problem/1915/A) | 1915 | 800 | Bitmasks, Implementation | [C++](1915A_Odd_One_Out.cpp) |
+| 50 | [Stair, Peak, or Neither?](https://codeforces.com/problemset/problem/1950/A) | 1950 | 800 | Implementation | [C++](1950A_Stair_Peak_or_Neither.cpp) |
+| 51 | [Creating Words](https://codeforces.com/problemset/problem/1985/A) | 1985 | 800 | Implementation, Strings | [C++](1985A_Creating_Words.cpp) |
+| 52 | [A+B Again?](https://codeforces.com/problemset/problem/1999/A) | 1999 | 800 | Implementation, Math | [C++](1999A_AB_Again.cpp) |
+| 53 | [Minimize!](https://codeforces.com/problemset/problem/2009/A) | 2009 | 800 | Brute Force, Math | [C++](2009A_Minimize.cpp) |
 <!-- SOLUTIONS:END -->
 
 ## 📚 Topics
@@ -191,7 +192,7 @@
 </details>
 
 <details>
-<summary><b>Implementation</b> (39)</summary>
+<summary><b>Implementation</b> (40)</summary>
 
 - [A+B Again?](1999A_AB_Again.cpp)
 - [Anton and Danik](734A_Anton_and_Danik.cpp)
@@ -223,6 +224,7 @@
 - [Petya and Strings](112A_Petya_and_Strings.cpp)
 - [Plus or Minus](1807A_Plus_or_Minus.cpp)
 - [Short Sort](1873A_Short_Sort.cpp)
+- [Spell Check](1722A_Spell_Check.cpp)
 - [Stair, Peak, or Neither?](1950A_Stair_Peak_or_Neither.cpp)
 - [Sum](1742A_Sum.cpp)
 - [To My Critics](1850A_To_My_Critics.cpp)
