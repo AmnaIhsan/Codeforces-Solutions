@@ -6,7 +6,7 @@
 
 [![Language](https://img.shields.io/badge/language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus)](https://isocpp.org/)
 [![Platform](https://img.shields.io/badge/platform-Codeforces-1f8acb?style=for-the-badge)](https://codeforces.com/)
-[![Solutions](https://img.shields.io/badge/solutions-56-2ea44f?style=for-the-badge)](#-statistics)
+[![Solutions](https://img.shields.io/badge/solutions-57-2ea44f?style=for-the-badge)](#-statistics)
 [![Sync](https://img.shields.io/badge/sync-Codeforces%20extension-8957e5?style=for-the-badge)](#-synchronization)
 
 [**Browse solutions**](#-solution-index) · [**Statistics**](#-statistics) · [**Topics**](#-topics) · [**Codeforces profile**](https://codeforces.com/profile/AmnaIhsan)
@@ -22,8 +22,8 @@
 
 | <sub>ACCEPTED SOLUTIONS</sub> | <sub>PRIMARY LANGUAGE</sub> | <sub>PROBLEM METADATA</sub> |
 |:---:|:---:|:---:|
-| <h2>56</h2> | <h2>C++</h2> | <h2>56/56</h2> |
-| ![Solutions](https://img.shields.io/badge/solutions-56-2ea44f?style=for-the-badge) | ![Language](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge) | ![Metadata](https://img.shields.io/badge/metadata-matched-8957e5?style=for-the-badge) |
+| <h2>57</h2> | <h2>C++</h2> | <h2>57/57</h2> |
+| ![Solutions](https://img.shields.io/badge/solutions-57-2ea44f?style=for-the-badge) | ![Language](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge) | ![Metadata](https://img.shields.io/badge/metadata-matched-8957e5?style=for-the-badge) |
 
 </div>
 
@@ -31,7 +31,7 @@
 
 | Codeforces rating | Solutions |
 |:--|--:|
-| 800 | 55 |
+| 800 | 56 |
 | 900–1199 | 1 |
 | 1200–1399 | 0 |
 | 1400+ | 0 |
@@ -41,9 +41,9 @@
 | Topic | Problems |
 |:--|--:|
 | Implementation | 42 |
+| Math | 14 |
 | Strings | 14 |
-| Math | 13 |
-| Brute Force | 12 |
+| Brute Force | 13 |
 | Greedy | 4 |
 | Constructive Algorithms | 3 |
 | Number Theory | 2 |
@@ -120,6 +120,7 @@
 | 54 | [Creating Words](https://codeforces.com/problemset/problem/1985/A) | 1985 | 800 | Implementation, Strings | [C++](1985A_Creating_Words.cpp) |
 | 55 | [A+B Again?](https://codeforces.com/problemset/problem/1999/A) | 1999 | 800 | Implementation, Math | [C++](1999A_AB_Again.cpp) |
 | 56 | [Minimize!](https://codeforces.com/problemset/problem/2009/A) | 2009 | 800 | Brute Force, Math | [C++](2009A_Minimize.cpp) |
+| 57 | [Easy Problem](https://codeforces.com/problemset/problem/2044/A) | 2044 | 800 | Brute Force, Math | [C++](2044A_Easy_Problem.cpp) |
 <!-- SOLUTIONS:END -->
 
 ## 📚 Topics
@@ -140,11 +141,12 @@
 </details>
 
 <details>
-<summary><b>Brute Force</b> (12)</summary>
+<summary><b>Brute Force</b> (13)</summary>
 
 - [Beautiful Year](271A_Beautiful_Year.cpp)
 - [Boy or Girl](236A_Boy_or_Girl.cpp)
 - [Buy a Shovel](732A_Buy_a_Shovel.cpp)
+- [Easy Problem](2044A_Easy_Problem.cpp)
 - [Games](268A_Games.cpp)
 - [I_love_\%username\%](155A_Iloveusername.cpp)
 - [Minimize!](2009A_Minimize.cpp)
@@ -253,7 +255,7 @@
 </details>
 
 <details>
-<summary><b>Math</b> (13)</summary>
+<summary><b>Math</b> (14)</summary>
 
 - [A+B Again?](1999A_AB_Again.cpp)
 - [Buy a Shovel](732A_Buy_a_Shovel.cpp)
@@ -261,6 +263,7 @@
 - [Candies and Two Sisters](1335A_Candies_and_Two_Sisters.cpp)
 - [Divisibility Problem](1328A_Divisibility_Problem.cpp)
 - [Drinks](200B_Drinks.cpp)
+- [Easy Problem](2044A_Easy_Problem.cpp)
 - [Game with Integers](1899A_Game_with_Integers.cpp)
 - [Insomnia cure](148A_Insomnia_cure.cpp)
 - [Minimize!](2009A_Minimize.cpp)
