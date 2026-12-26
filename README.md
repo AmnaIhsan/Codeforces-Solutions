@@ -6,7 +6,7 @@
 
 [![Language](https://img.shields.io/badge/language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus)](https://isocpp.org/)
 [![Platform](https://img.shields.io/badge/platform-Codeforces-1f8acb?style=for-the-badge)](https://codeforces.com/)
-[![Solutions](https://img.shields.io/badge/solutions-55-2ea44f?style=for-the-badge)](#-statistics)
+[![Solutions](https://img.shields.io/badge/solutions-56-2ea44f?style=for-the-badge)](#-statistics)
 [![Sync](https://img.shields.io/badge/sync-Codeforces%20extension-8957e5?style=for-the-badge)](#-synchronization)
 
 [**Browse solutions**](#-solution-index) · [**Statistics**](#-statistics) · [**Topics**](#-topics) · [**Codeforces profile**](https://codeforces.com/profile/AmnaIhsan)
@@ -22,8 +22,8 @@
 
 | <sub>ACCEPTED SOLUTIONS</sub> | <sub>PRIMARY LANGUAGE</sub> | <sub>PROBLEM METADATA</sub> |
 |:---:|:---:|:---:|
-| <h2>55</h2> | <h2>C++</h2> | <h2>55/55</h2> |
-| ![Solutions](https://img.shields.io/badge/solutions-55-2ea44f?style=for-the-badge) | ![Language](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge) | ![Metadata](https://img.shields.io/badge/metadata-matched-8957e5?style=for-the-badge) |
+| <h2>56</h2> | <h2>C++</h2> | <h2>56/56</h2> |
+| ![Solutions](https://img.shields.io/badge/solutions-56-2ea44f?style=for-the-badge) | ![Language](https://img.shields.io/badge/C%2B%2B-100%25-00599C?style=for-the-badge) | ![Metadata](https://img.shields.io/badge/metadata-matched-8957e5?style=for-the-badge) |
 
 </div>
 
@@ -31,7 +31,7 @@
 
 | Codeforces rating | Solutions |
 |:--|--:|
-| 800 | 54 |
+| 800 | 55 |
 | 900–1199 | 1 |
 | 1200–1399 | 0 |
 | 1400+ | 0 |
@@ -40,7 +40,7 @@
 
 | Topic | Problems |
 |:--|--:|
-| Implementation | 41 |
+| Implementation | 42 |
 | Strings | 14 |
 | Math | 13 |
 | Brute Force | 12 |
@@ -107,18 +107,19 @@
 | 41 | [YES or YES?](https://codeforces.com/problemset/problem/1703/A) | 1703 | 800 | Brute Force, Implementation, Strings | [C++](1703A_YES_or_YES.cpp) |
 | 42 | [Spell Check](https://codeforces.com/problemset/problem/1722/A) | 1722 | 800 | Implementation | [C++](1722A_Spell_Check.cpp) |
 | 43 | [Sum](https://codeforces.com/problemset/problem/1742/A) | 1742 | 800 | Implementation | [C++](1742A_Sum.cpp) |
-| 44 | [Codeforces Checking](https://codeforces.com/problemset/problem/1791/A) | 1791 | 800 | Implementation, Strings | [C++](1791A_Codeforces_Checking.cpp) |
-| 45 | [Plus or Minus](https://codeforces.com/problemset/problem/1807/A) | 1807 | 800 | Implementation | [C++](1807A_Plus_or_Minus.cpp) |
-| 46 | [Love Story](https://codeforces.com/problemset/problem/1829/A) | 1829 | 800 | Implementation, Strings | [C++](1829A_Love_Story.cpp) |
-| 47 | [Blank Space](https://codeforces.com/problemset/problem/1829/B) | 1829 | 800 | Implementation | [C++](1829B_Blank_Space.cpp) |
-| 48 | [To My Critics](https://codeforces.com/problemset/problem/1850/A) | 1850 | 800 | Implementation, Sorting | [C++](1850A_To_My_Critics.cpp) |
-| 49 | [Short Sort](https://codeforces.com/problemset/problem/1873/A) | 1873 | 800 | Brute Force, Implementation | [C++](1873A_Short_Sort.cpp) |
-| 50 | [Game with Integers](https://codeforces.com/problemset/problem/1899/A) | 1899 | 800 | Games, Math, Number Theory | [C++](1899A_Game_with_Integers.cpp) |
-| 51 | [Odd One Out](https://codeforces.com/problemset/problem/1915/A) | 1915 | 800 | Bitmasks, Implementation | [C++](1915A_Odd_One_Out.cpp) |
-| 52 | [Stair, Peak, or Neither?](https://codeforces.com/problemset/problem/1950/A) | 1950 | 800 | Implementation | [C++](1950A_Stair_Peak_or_Neither.cpp) |
-| 53 | [Creating Words](https://codeforces.com/problemset/problem/1985/A) | 1985 | 800 | Implementation, Strings | [C++](1985A_Creating_Words.cpp) |
-| 54 | [A+B Again?](https://codeforces.com/problemset/problem/1999/A) | 1999 | 800 | Implementation, Math | [C++](1999A_AB_Again.cpp) |
-| 55 | [Minimize!](https://codeforces.com/problemset/problem/2009/A) | 2009 | 800 | Brute Force, Math | [C++](2009A_Minimize.cpp) |
+| 44 | [A+B?](https://codeforces.com/problemset/problem/1772/A) | 1772 | 800 | Implementation | [C++](1772A_AB.cpp) |
+| 45 | [Codeforces Checking](https://codeforces.com/problemset/problem/1791/A) | 1791 | 800 | Implementation, Strings | [C++](1791A_Codeforces_Checking.cpp) |
+| 46 | [Plus or Minus](https://codeforces.com/problemset/problem/1807/A) | 1807 | 800 | Implementation | [C++](1807A_Plus_or_Minus.cpp) |
+| 47 | [Love Story](https://codeforces.com/problemset/problem/1829/A) | 1829 | 800 | Implementation, Strings | [C++](1829A_Love_Story.cpp) |
+| 48 | [Blank Space](https://codeforces.com/problemset/problem/1829/B) | 1829 | 800 | Implementation | [C++](1829B_Blank_Space.cpp) |
+| 49 | [To My Critics](https://codeforces.com/problemset/problem/1850/A) | 1850 | 800 | Implementation, Sorting | [C++](1850A_To_My_Critics.cpp) |
+| 50 | [Short Sort](https://codeforces.com/problemset/problem/1873/A) | 1873 | 800 | Brute Force, Implementation | [C++](1873A_Short_Sort.cpp) |
+| 51 | [Game with Integers](https://codeforces.com/problemset/problem/1899/A) | 1899 | 800 | Games, Math, Number Theory | [C++](1899A_Game_with_Integers.cpp) |
+| 52 | [Odd One Out](https://codeforces.com/problemset/problem/1915/A) | 1915 | 800 | Bitmasks, Implementation | [C++](1915A_Odd_One_Out.cpp) |
+| 53 | [Stair, Peak, or Neither?](https://codeforces.com/problemset/problem/1950/A) | 1950 | 800 | Implementation | [C++](1950A_Stair_Peak_or_Neither.cpp) |
+| 54 | [Creating Words](https://codeforces.com/problemset/problem/1985/A) | 1985 | 800 | Implementation, Strings | [C++](1985A_Creating_Words.cpp) |
+| 55 | [A+B Again?](https://codeforces.com/problemset/problem/1999/A) | 1999 | 800 | Implementation, Math | [C++](1999A_AB_Again.cpp) |
+| 56 | [Minimize!](https://codeforces.com/problemset/problem/2009/A) | 2009 | 800 | Brute Force, Math | [C++](2009A_Minimize.cpp) |
 <!-- SOLUTIONS:END -->
 
 ## 📚 Topics
@@ -204,9 +205,10 @@
 </details>
 
 <details>
-<summary><b>Implementation</b> (41)</summary>
+<summary><b>Implementation</b> (42)</summary>
 
 - [A+B Again?](1999A_AB_Again.cpp)
+- [A+B?](1772A_AB.cpp)
 - [Anton and Danik](734A_Anton_and_Danik.cpp)
 - [Anton and Letters](443A_Anton_and_Letters.cpp)
 - [Anton and Polyhedrons](785A_Anton_and_Polyhedrons.cpp)
